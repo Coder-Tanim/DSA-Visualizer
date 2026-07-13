@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSA Visualizer - Learn Algorithms & Data Structures</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2>DSA Visualizer</h2>
+    </div>
+    <div class="nav-section">
+      <h3>Sorting</h3>
+      <a href="#" data-page="bubble-sort">Bubble Sort</a>
+      <a href="#" data-page="selection-sort">Selection Sort</a>
+      <a href="#" data-page="insertion-sort">Insertion Sort</a>
+      <a href="#" data-page="merge-sort">Merge Sort</a>
+      <a href="#" data-page="quick-sort">Quick Sort</a>
+    </div>
+    <div class="nav-section">
+      <h3>Searching</h3>
+      <a href="#" data-page="linear-search">Linear Search</a>
+      <a href="#" data-page="binary-search">Binary Search</a>
+    </div>
+    <div class="nav-section">
+      <h3>Data Structures</h3>
+      <a href="#" data-page="linked-list">Linked List</a>
+      <a href="#" data-page="stack">Stack</a>
+      <a href="#" data-page="queue">Queue</a>
+      <a href="#" data-page="binary-tree">Binary Tree</a>
+    </div>
+    <div class="nav-section">
+      <h3>Graph</h3>
+      <a href="#" data-page="graph">Graph BFS/DFS</a>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">&#9776;</button>
+      <h1 id="pageTitle">Welcome to DSA Visualizer</h1>
+    </header>
+
+    <div class="content" id="contentArea">
+      <div class="welcome">
+        <h1>Learn Data Structures & Algorithms</h1>
+        <p>Interactive visualizations to help you understand how algorithms and data structures work.</p>
+        <div class="welcome-grid">
+          <div class="welcome-card" data-page="bubble-sort">
+            <span class="icon">&#9881;</span>
+            <h3>Sorting</h3>
+            <p>Bubble, Selection, Insertion, Merge, Quick Sort</p>
+          </div>
+          <div class="welcome-card" data-page="linear-search">
+            <span class="icon">&#128269;</span>
+            <h3>Searching</h3>
+            <p>Linear & Binary Search</p>
+          </div>
+          <div class="welcome-card" data-page="linked-list">
+            <span class="icon">&#128196;</span>
+            <h3>Data Structures</h3>
+            <p>Linked List, Stack, Queue, Binary Tree</p>
+          </div>
+          <div class="welcome-card" data-page="graph">
+            <span class="icon">&#128300;</span>
+            <h3>Graphs</h3>
+            <p>BFS & DFS Traversal</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/sorting.js"></script>
+  <script src="js/searching.js"></script>
+  <script src="js/linkedlist.js"></script>
+  <script src="js/stack.js"></script>
+  <script src="js/queue.js"></script>
+  <script src="js/binarytree.js"></script>
+  <script src="js/graph.js"></script>
+</body>
+</html>
