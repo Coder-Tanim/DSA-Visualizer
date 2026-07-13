@@ -1,57 +1,86 @@
 # DSA Visualizer
 
-Interactive web-based visualizations for learning data structures and algorithms. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no dependencies.
+> **Learn data structures & algorithms through interactive visualizations.**
 
-## Features
+[![Built with](https://img.shields.io/badge/Built%20with-Vanilla%20JS-f7df1e?logo=javascript&logoColor=black)]()
+[![No deps](https://img.shields.io/badge/Dependencies-None-success)]()
+[![License](https://img.shields.io/badge/License-MIT-blue)]()
 
-### Sorting
-- Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort
-- Animated bar charts with color-coded states (comparing, swapping, sorted)
-- Pivot highlighting for Quick Sort
-- Adjustable array size and animation speed
+---
 
-### Searching
-- Linear Search, Binary Search
-- Step-by-step comparison highlighting
-- L/R/M markers for Binary Search showing left, right, and mid pointers
-- Search range indicators
+##  Algorithms & Data Structures
 
-### Data Structures
-- **Linked List** — append, prepend, insert at, remove with node/arrow visualization
-- **Stack** — push/pop with LIFO stack layout
-- **Queue** — enqueue/dequeue with front/rear labels
-- **Binary Search Tree** — insert, clear, inorder/preorder/postorder traversal with animated node highlighting
+| Category | Topics |
+|---|---|
+| **Sorting** | Bubble, Selection, Insertion, Merge, Quick Sort |
+| **Searching** | Linear Search, Binary Search |
+| **Data Structures** | Linked List, Stack, Queue, Binary Search Tree |
+| **Graph** | BFS Traversal, DFS Traversal |
 
-### Graph
-- BFS and DFS traversal on a connected graph
-- Real-time queue/stack display during traversal
-- Node coloring: queued → current → visited
+---
 
-## Usage
+##  Visual Highlights
 
-Open `index.html` in any modern browser. No server required.
+- **Animated bar charts** with color-coded states (comparing, swapping, sorted, pivot)
+- **Step info panel** shows exactly what the algorithm is doing at each step
+- **Speed control** — slow down for study, speed up for review
+- **L/R/M markers** on binary search showing left, right, and mid pointers
+- **Tree traversal** highlighting animates through inorder/preorder/postorder
+- **BFS/DFS** shows the queue/stack changing in real time as nodes are visited
 
-Navigate via the sidebar. Each visualization has controls for generating data, running the algorithm, and adjusting speed.
+---
 
-## File Structure
+##  Quick Start
+
+No build step. No server. No install.
+
+```
+git clone <repo>
+cd dsa-visualizer
+start index.html
+```
+
+Or open `index.html` in any modern browser.
+
+---
+
+##  Persistence
+
+The page uses **URL hash routing** — reload or bookmark any page directly:
+
+```
+index.html            →  Welcome
+index.html#quick-sort      →  Quick Sort
+index.html#binary-search   →  Binary Search
+index.html#binary-tree     →  Binary Tree
+index.html#graph           →  Graph BFS/DFS
+```
+
+Browser back/forward buttons also work.
+
+---
+
+##  File Structure
 
 ```
 dsa-visualizer/
-├── index.html
-├── README.md
+├── index.html          Entry point
 ├── css/
-│   └── style.css
-└── js/
-    ├── main.js          # App shell, navigation, hash routing
-    ├── sorting.js       # 5 sorting algorithms
-    ├── searching.js     # Linear & Binary search
-    ├── linkedlist.js    # Linked list operations
-    ├── stack.js         # Stack push/pop
-    ├── queue.js         # Queue enqueue/dequeue
-    ├── binarytree.js    # BST with 3 traversal modes
-    └── graph.js         # BFS & DFS traversal
+│   └── style.css       Dark theme, responsive layout
+├── js/
+│   ├── main.js         App shell, navigation, hash router
+│   ├── sorting.js      5 sort visualizations
+│   ├── searching.js    Linear & Binary search
+│   ├── linkedlist.js   Linked list operations
+│   ├── stack.js        Stack push/pop
+│   ├── queue.js        Queue enqueue/dequeue
+│   ├── binarytree.js   BST with traversals
+│   └── graph.js        BFS & DFS traversal
+└── README.md
 ```
 
-## Persistence
+---
 
-The page uses URL hash routing — reloading or sharing a URL like `index.html#quick-sort` lands directly on that visualization.
+##  Tech Stack
+
+**Zero dependencies.** Just HTML, CSS, and plain JavaScript — works in any modern browser.
